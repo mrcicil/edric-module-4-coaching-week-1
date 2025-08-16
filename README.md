@@ -4,7 +4,7 @@
 
 ### Agenda
 
-- Recap: Introduction to DevOps
+- Recap: Introduction to DevOps this is for testing
 - Case Study: Crowdstrike
 - Demo: GitHub MCP Server
 - Recap: Git Branching Strategies
@@ -46,20 +46,24 @@
 ## Case Study: CrowdStrike Incident - The Largest IT Outage in History
 
 ### What Happened
+
 On July 19, 2024, CrowdStrike released a faulty configuration update (Channel File 291) that caused widespread crashes of Windows systems running their Falcon security software, resulting in the largest IT outage in history.
 
 ### Timeline of Events
 
 **July 19, 2024:**
+
 - **04:09 UTC** - CrowdStrike released problematic sensor configuration update
 - **05:27 UTC** - CrowdStrike identified issue and reverted changes (too late)
 - **06:48 UTC** - Azure and Google Cloud platforms reported widespread system crashes
 
 **Recovery Period:**
+
 - **July 19-22** - Manual remediation required (deleting faulty .sys files)
 - **July 29** - 99% of affected systems back online
 
 ### Impact Scale
+
 - **8.5 million devices** affected globally
 - **5,078 flights** canceled (4.6% of scheduled flights)
 - **$5+ billion** in estimated losses
@@ -67,6 +71,7 @@ On July 19, 2024, CrowdStrike released a faulty configuration update (Channel Fi
 - Disrupted airlines, healthcare, financial services, and critical infrastructure
 
 ### Technical Details
+
 - **Affected Systems:** Windows 10/11 running CrowdStrike Falcon software
 - **Unaffected:** macOS and Linux systems
 - **Cause:** Logic error in configuration file → Out-of-bounds memory read due to mismatch in expected vs actual input fields (21 fields provided vs 20 expected)
@@ -74,13 +79,16 @@ On July 19, 2024, CrowdStrike released a faulty configuration update (Channel Fi
 ### Aftermath and Response
 
 **Company Response:**
+
 - **July 24, 2024** - CrowdStrike published Post-Incident Review
 - **August 6, 2024** - Published Root Cause Analysis with mitigation steps
 
 **Legal Consequences:**
+
 - **October 2024** - Delta Air Lines filed $500 million lawsuit alleging gross negligence and breach of contract
 
 **Industry Impact:**
+
 - Called the "largest IT outage in history" by cybersecurity experts
 - Highlighted risks of single-vendor dependency in critical infrastructure
 - Prompted industry-wide discussions about software testing and deployment practices
@@ -116,7 +124,6 @@ On July 19, 2024, CrowdStrike released a faulty configuration update (Channel Fi
 ## What is MCP?
 
 The **Model Context Protocol (MCP)** is a protocol that enables development tools like IDEs and source control systems to interact with AI models in a structured way. It provides a standardized way to send and receive contextual information so the AI can provide better, context-aware responses.
-
 
 ### Key points:
 
@@ -203,16 +210,16 @@ Interact with the latest GitHub MCP server via chat and let AI do the magic.
 
 ### Git Commands Cheat Sheet
 
-| Command        | Description                                       |
-| -------------- | ------------------------------------------------- |
-| `git log`      | Show commit logs                                  |
-| `git diff`     | Show changes between commits                      |
-| `git pull`     | Fetch and integrate with local branch             |
-| `git remote`   | Manage remote URLs                                |
-| `git branch`   | List/create branches                              |
-| `git checkout` | Switch branches                                   |
-| `git merge`    | Merge changes between branches                    |
-| `git stash`    | Temporarily remove changes                        |
-| `git rebase`   | Reapply commits on top of another base tip        |
-| `git reset`    | Reset current branch to a specific state          |
-| `git revert`   | Create a new commit to reverse changes            |
+| Command        | Description                                |
+| -------------- | ------------------------------------------ |
+| `git log`      | Show commit logs                           |
+| `git diff`     | Show changes between commits               |
+| `git pull`     | Fetch and integrate with local branch      |
+| `git remote`   | Manage remote URLs                         |
+| `git branch`   | List/create branches                       |
+| `git checkout` | Switch branches                            |
+| `git merge`    | Merge changes between branches             |
+| `git stash`    | Temporarily remove changes                 |
+| `git rebase`   | Reapply commits on top of another base tip |
+| `git reset`    | Reset current branch to a specific state   |
+| `git revert`   | Create a new commit to reverse changes     |
